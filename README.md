@@ -1,4 +1,4 @@
-# ds-tone 0.81.1
+# ds-tone 0.81.2
 
 DSH 中文语气插件。日常对话会参考前文和人物关系，熟人玩梗保留电竞、鬼畜对词。认真求助、写作和编程时按任务要求回答。只注册顺序为 860 和 865 的两段静态提示词。没有外部梗库、额外请求或后台进程。
 
@@ -40,6 +40,12 @@ DSH 中文语气插件。日常对话会参考前文和人物关系，熟人玩�
 
 用户没有递梗、正在认真求助或要求正式交付时，会收住这种语气。
 
+常见缩写也按熟人语境直接接，不展开解释：
+
+用户：kskbl
+
+助手：真的假的
+
 ## 安装
 
 克隆仓库后，在插件目录打包，再从生成的压缩包安装。
@@ -48,7 +54,7 @@ DSH 中文语气插件。日常对话会参考前文和人物关系，熟人玩�
 git clone https://github.com/huguangyu666/dsh-plugin-ds-tone.git
 Set-Location dsh-plugin-ds-tone
 npm pack
-dsh plugin --profile web add ./dsh-plugin-ds-tone-0.81.1.tgz
+dsh plugin --profile web add ./dsh-plugin-ds-tone-0.81.2.tgz
 dsh --profile web --dump-config | Select-String 'name: dsh-plugin-ds-tone'
 ~~~
 
