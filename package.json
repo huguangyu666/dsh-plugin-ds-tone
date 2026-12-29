@@ -1,0 +1,26 @@
+{
+  "name": "dsh-plugin-ds-tone",
+  "version": "0.81.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "description": "DSH 中文语气插件 · 电竞与鬼畜圈梗、日常聊天、代写与专业任务",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh": ">=0.2.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh": {
+      "optional": true
+    }
+  },
+  "files": [
+    "lib/index.js",
+    "cordis.patch.yml",
+    "README.md"
+  ]
+}
